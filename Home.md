@@ -25,7 +25,7 @@ void onJoin(dyn player) {
 |---|---|
 | `.jmp` | a script |
 | `.jma` | an access policy: what scripts may use from Java |
-| `.jmc` | a config: values and conditions, no loops and no Java |
+| `.jmc` | a config: values and conditions, no loops and no Java; read into a Java record, written from one |
 
 ## Pages
 

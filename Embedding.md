@@ -105,4 +105,4 @@ Blocking Java calls (`Thread.sleep`, waiting on a lock) are not interrupted - cl
 
 ## Configs
 
-`Config.load(Path)` reads a `.jmc` file into a table, see [Configs](Configs).
+A plugin's settings are a `.jmc` file and a record: `Config.loadOrCreate(path, defaults)` reads it, creates it from the defaults and keeps it complete; `Config.update(path, name, value)` saves one value without disturbing the rest of the file. See [Configs](Configs).
